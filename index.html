@@ -7,7 +7,150 @@
   <title>Buckley Precinct Regeneration | Strategic Urban Transformation Blueprint</title>
   
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2.1">
+  <style>
+    /* Critical Footer Styles to guarantee perfect rendering regardless of cache */
+    footer#footer,
+    .site-footer,
+    .footer-cta-sec {
+      background-color: #090d16 !important;
+      color: #f8fafc !important;
+      padding: 5rem 0 3rem !important;
+      border-top: 1px solid #1e293b !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+      clear: both !important;
+    }
+    
+    .site-footer .footer-grid,
+    .footer-cta-sec .footer-grid {
+      display: grid !important;
+      grid-template-columns: 1.4fr 1fr 1.2fr !important;
+      gap: 4rem !important;
+      border-bottom: 1px solid #1e293b !important;
+      padding-bottom: 4rem !important;
+      margin-bottom: 3rem !important;
+    }
+    
+    .site-footer .footer-brand-col {
+      max-width: 420px !important;
+    }
+    
+    .site-footer .footer-brand-col .logo {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 0.5rem !important;
+      font-size: 1.1rem !important;
+      font-weight: 800 !important;
+      letter-spacing: 0.08em !important;
+      text-transform: uppercase !important;
+      color: #f8fafc !important;
+      text-decoration: none !important;
+      margin-bottom: 1.25rem !important;
+    }
+    
+    .site-footer .footer-brand-col .logo .logo-light {
+      color: #94a3b8 !important;
+      font-weight: 300 !important;
+    }
+    
+    .site-footer .footer-desc {
+      font-size: 0.95rem !important;
+      color: #94a3b8 !important;
+      line-height: 1.7 !important;
+      margin: 0 !important;
+    }
+    
+    .site-footer .footer-col-title {
+      font-size: 0.85rem !important;
+      font-weight: 700 !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.1em !important;
+      color: #c2410c !important;
+      margin-bottom: 1.5rem !important;
+    }
+    
+    .site-footer .footer-nav-list {
+      list-style: none !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0.85rem !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+    
+    .site-footer .footer-nav-list a {
+      color: #94a3b8 !important;
+      font-size: 0.925rem !important;
+      text-decoration: none !important;
+      transition: all 0.2s ease !important;
+      display: inline-block !important;
+    }
+    
+    .site-footer .footer-nav-list a:hover {
+      color: #f8fafc !important;
+      transform: translateX(4px) !important;
+    }
+    
+    .site-footer .contact-info-list {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 1.25rem !important;
+    }
+    
+    .site-footer .contact-item {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 0.25rem !important;
+      font-size: 0.9rem !important;
+      color: #94a3b8 !important;
+    }
+    
+    .site-footer .contact-item-title {
+      font-weight: 600 !important;
+      color: #f8fafc !important;
+      font-size: 0.8rem !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.05em !important;
+    }
+    
+    .site-footer .footer-bottom {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      font-size: 0.825rem !important;
+      color: #64748b !important;
+      flex-wrap: wrap !important;
+      gap: 1rem !important;
+    }
+    
+    .site-footer .footer-bottom-links {
+      display: flex !important;
+      gap: 2rem !important;
+    }
+    
+    .site-footer .footer-bottom-link {
+      color: #64748b !important;
+      text-decoration: none !important;
+      transition: color 0.2s ease !important;
+    }
+    
+    .site-footer .footer-bottom-link:hover {
+      color: #f8fafc !important;
+    }
+    
+    @media (max-width: 900px) {
+      .site-footer .footer-grid,
+      .footer-cta-sec .footer-grid {
+        grid-template-columns: 1fr !important;
+        gap: 3rem !important;
+      }
+      .site-footer .footer-bottom {
+        flex-direction: column !important;
+        text-align: center !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -32,7 +175,6 @@
         <a href="#financials" class="nav-link">Financials</a>
         <a href="#roadmap" class="nav-link">Roadmap</a>
         <a href="#consultation" class="nav-link">Consultation</a>
-        <a href="#contact" class="btn btn-primary nav-btn">Register Interest</a>
       </nav>
     </div>
   </header>
@@ -49,7 +191,7 @@
         </p>
         <div class="hero-ctas">
           <a href="#solution" class="btn btn-primary">View the Masterplan</a>
-          <a href="#contact" class="btn btn-secondary">Join the Coalition</a>
+          <a href="#consultation" class="btn btn-secondary">Community Consultation</a>
         </div>
       </div>
       <div class="hero-image-wrapper">
@@ -635,50 +777,62 @@
 
   <!-- Community & Digital Consultation Section -->
   <section id="consultation" class="community-sec">
-    <div class="container community-grid">
-      <div class="community-left">
+    <div class="container">
+      <div class="community-header">
         <span class="section-tag">Citizen Engagement</span>
         <div class="o2o-badge">
           <span class="o2o-badge-dot"></span>O2O Engagement Campaign Active
         </div>
         <h2 class="section-title">Community-Led Consultation</h2>
-        <p class="lead-text" style="font-size: 1rem; margin-bottom: 1.5rem;">
+        <p class="lead-text">
           To ensure the development aligns with local priorities and matches the needs of Flintshire residents, we deploy a modern Online-to-Offline (O2O) digital consultation framework. This guarantees that community feedback actively guides design and commercial tenant mixes.
         </p>
-        
-        <div class="community-features">
-          <div class="feature-box">
-            <h4>Precinct QR Gateways</h4>
-            <p>High-visibility QR codes placed on vacant precinct windows allow passersby to scan and instantly access the digital consultation portal.</p>
-          </div>
-          <div class="feature-box">
-            <h4>Mobile-First Surveys</h4>
-            <p>Citizens can provide feedback on key designs, high-density residential layouts, green rooftop access, and preferred local shop tenancies.</p>
-          </div>
-        </div>
       </div>
       
-      <div class="community-visual">
-        <div class="qr-mockup">
-          <div class="qr-pattern"></div>
+      <div class="community-features">
+        <div class="feature-box">
+          <h4>Digital Consultation Portal</h4>
+          <p>Direct public consultation gateway allowing citizens to review detailed plans, floorplates, and environmental impact assessments.</p>
         </div>
-        <div class="qr-caption">Scan to Join the Conversation</div>
-        <div class="qr-sub">Scan the precinct window QR codes to participate in the digital consultation and view 3D renders.</div>
+        <div class="feature-box">
+          <h4>Mobile-First Surveys</h4>
+          <p>Citizens can provide feedback on key designs, high-density residential layouts, green rooftop access, and preferred local shop tenancies.</p>
+        </div>
+        <div class="feature-box">
+          <h4>Stakeholder Workshops</h4>
+          <p>In-person working sessions with local traders, civic societies, and Flintshire representatives to co-design town square amenities.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer & Contact Form Section -->
-  <section id="contact" class="footer-cta-sec">
+  <!-- Site Footer -->
+  <footer id="footer" class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-info-column">
-          <span class="section-tag">Get in Touch</span>
-          <h2 class="footer-logo">Buckley Precinct Regeneration</h2>
+        <div class="footer-brand-col">
+          <a href="#hero" class="logo">
+            <span class="logo-accent"></span>BUCKLEY <span class="logo-light">PRECINCT</span>
+          </a>
           <p class="footer-desc">
-            We are actively seeking to build relationships with Build-to-Rent (BTR) equity partners, potential commercial and retail anchor tenants, local authority bodies, and community leaders. Contact our strategic coordination team to register interest or request the full strategic prospectus.
+            A strategic urban transformation blueprint for Buckley Town Centre, establishing a resilient, mixed-use environment designed to attract private equity, secure government grants, and restore civic pride in Flintshire.
           </p>
-          
+        </div>
+        
+        <div class="footer-nav-col">
+          <h4 class="footer-col-title">Masterplan Sections</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#challenge">The "Do Nothing" Scenario</a></li>
+            <li><a href="#masterplan-layout">Three-Stage Masterplan</a></li>
+            <li><a href="#solution">Spatial Strategy</a></li>
+            <li><a href="#financials">Financial Memorandum</a></li>
+            <li><a href="#roadmap">Delivery Roadmap</a></li>
+            <li><a href="#consultation">Community Consultation</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact-col">
+          <h4 class="footer-col-title">Coordination & Contact</h4>
           <div class="contact-info-list">
             <div class="contact-item">
               <span class="contact-item-title">Coordinator:</span>
@@ -694,59 +848,6 @@
             </div>
           </div>
         </div>
-        
-        <div class="footer-form-wrapper">
-          <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-light);">Register Stakeholder Interest</h3>
-          <form id="prospectus-form">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="first-name" class="form-label">First Name</label>
-                <input type="text" id="first-name" class="form-control" placeholder="John" required>
-              </div>
-              <div class="form-group">
-                <label for="last-name" class="form-label">Last Name</label>
-                <input type="text" id="last-name" class="form-control" placeholder="Smith" required>
-              </div>
-            </div>
-            
-            <div class="form-group">
-              <label for="email" class="form-label">Email Address</label>
-              <input type="email" id="email" class="form-control" placeholder="john.smith@organisation.co.uk" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="stakeholder-type" class="form-label">I represent a...</label>
-              <select id="stakeholder-type" class="form-control" required>
-                <option value="" disabled selected>Select stakeholder profile</option>
-                <option value="Local Authority (Flintshire County Council / Welsh Government)">Local Authority (Flintshire / Welsh Gov)</option>
-                <option value="Institutional Investor / BTR Developer">Institutional Investor / BTR Developer</option>
-                <option value="Prospective Commercial / Retail Tenant">Prospective Commercial / Retail Tenant</option>
-                <option value="Local Resident / Community Advocate">Local Resident / Community Advocate</option>
-              </select>
-            </div>
-            
-            <div class="form-group">
-              <label for="message" class="form-label">Message / Area of Interest</label>
-              <textarea id="message" rows="4" class="form-control" placeholder="Please outline your inquiry or areas of potential alignment..."></textarea>
-            </div>
-            
-            <div class="form-group form-checkbox-group">
-              <input type="checkbox" id="request-blueprint" class="form-checkbox" checked>
-              <label for="request-blueprint" class="form-checkbox-label">
-                I request the full Strategic PDF Prospectus & Blueprint.
-              </label>
-            </div>
-            
-            <div class="form-group form-checkbox-group" style="margin-bottom: 2rem;">
-              <input type="checkbox" id="consent-updates" class="form-checkbox" checked>
-              <label for="consent-updates" class="form-checkbox-label">
-                I consent to receive progress reports and invitations to stakeholder design workshops.
-              </label>
-            </div>
-            
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Register Interest & Request Blueprint</button>
-          </form>
-        </div>
       </div>
       
       <div class="footer-bottom">
@@ -758,20 +859,7 @@
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- Form Success Modal -->
-  <div class="modal-overlay" id="success-modal">
-    <div class="modal-box">
-      <button class="modal-close-btn" id="modal-close" aria-label="Close Modal">&times;</button>
-      <div class="modal-icon">✓</div>
-      <h3 class="modal-title">Registration Confirmed</h3>
-      <p class="modal-desc" id="modal-success-msg">
-        Thank you for your interest in the Buckley Precinct Regeneration. Your stakeholder profile has been registered. The Strategic PDF Blueprint has been dispatched to your email address.
-      </p>
-      <button class="btn btn-primary" id="modal-btn-close">Return to Site</button>
-    </div>
-  </div>
+  </footer>
 
   <!-- JavaScript Interactions -->
   <script src="app.js"></script>
