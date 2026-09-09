@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "Designed to drive the daytime economy and support local businesses. The mid-levels feature high-specification, flexible office spaces and coworking tech hubs. Large window spans allow natural light to flood the floorplates, creating an inspiring work environment for remote professionals, startups, and public service offices.",
       bullets: [
         "Flexible office floorplates adaptable for single tenants or co-working layouts.",
-        "High-speed fiber connectivity and premium digital infrastructure.",
+        "High-speed fibre connectivity and premium digital infrastructure.",
         "Daytime occupancy supporting Ground Floor retail and F&B trade."
       ]
     },
